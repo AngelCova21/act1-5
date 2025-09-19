@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Título de mi página</title>
+</head>
+<body>
+    <h2>Descarga del archivo</h2>
+    <p>Haz clic en el siguiente enlace para descargar el archivo.</p>
+
+    <a href="archivo.docx"download>Descargar archivo</a>
+
+    <script>
+    var password = promt("Ingrese la contraseña");
+
+    if (password === null) {
+        alert("Operación cancelada");
+      }  else if (password === "gordito21") {
+        alert("Acceso permitido");
+      } else {
+         alert("Acceso denegado");
+         window.location.href = "https://www.youtube.com/watch?v=nmqLJsgyrQ4"
+      }
+      </script>
+      
+</body>
+</html>
